@@ -8,15 +8,15 @@
 
 
 ### Как запустить
-
+```bash
 dotnet build
 dotnet test
 dotnet run --project LogHound.Cli
-
+```
 ### Структура
 
 - LogHound.Core - логика (парсер, детекторы)
 - LogHound.Cli - консольная программа
 - LogHound.Tests - тесть
 
-
+`
