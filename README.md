@@ -19,4 +19,3 @@ dotnet run --project LogHound.Cli
 - LogHound.Cli - консольная программа
 - LogHound.Tests - тесть
 
-`
